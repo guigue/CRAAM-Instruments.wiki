@@ -75,4 +75,8 @@ The data model is described in `.xml` files located in the `HATSXMLPATH` directo
   RBD files: hats-YYYY-MM-DDTHH00.rbd
   AUX files: hats-YYYY-MM-DDTHH00.aux
 ```
-where `YYYY-MM-DDTHH00` is the observation time in ISO format (see that minutes are set to 00, even if the observation starts after 0 minutes). Every hour a new pair of RBD/AUX files are created. 
+where `YYYY-MM-DDTHH00` is the observation time in ISO format (see that minutes are set to 00, even if the observation starts after 0 minutes). Every hour a new pair of RBD/AUX files is created.
+
+RBD files have the Golay readouts in ADC units (integer number from 1 to $10^{24}-1$) 
+
+### Weath 
