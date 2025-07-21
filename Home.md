@@ -60,11 +60,19 @@ The **HATS** Operation, Monitoring and Storage (HOMS) computer at the **OAFA** o
 
 ## HATS Data Model
 
-**HATS** data is distributed between binary files and log (`ascii`). Astronomical data, or just *data*, is stored in `.rnd` binary files (for Raw Binary Data), auxiliary data is  stored in `.aux` binaly files. Auxiliary files are stored in a subdirectory of the main data directory. The log files are also stored in another subdirectory of the main data directory. This is
+**HATS** data is distributed between binary files and log (`ascii`). Astronomical data, or just *data*, is stored in `.rbd` binary files (for Raw Binary Data), auxiliary data is stored in `.aux` binary files. Auxiliary files are stored in a subdirectory of the main data directory. The log files are stored in another subdirectory at the same main data directory level. Graphically:
 ```
-       data
-         :  
-         :__ aux 
-         : 
-         :__ log 
+       root
+         |
+         |__data
+         |    | 
+         |    |__ aux 
+         |
+         |__log 
 ```
+The data model is described in `.xml` files located in the `HATSXMLPATH` directory defined during the installation process in an environment variable (see above). `.rbd` are defined in `HATSDataFormat.xml` while `.aux` files in `HATSAuxFormat.xml`. Filename format is defined in the acquisition software (`HOMS_data_transfer_daemon.c`). The name is as follows
+```
+  RBD files: hats-YYYY-MM-DDTHH00.rbd
+  AUX files: hats-YYYY-MM-DDTHH00.aux
+```
+where `YYYY-MM-DDTHH00` is the observation time in ISO format (see that minutes are set to 00, even if the observation starts after 0 minutes). Every hour a new pair of RBD/AUX files are created. 
