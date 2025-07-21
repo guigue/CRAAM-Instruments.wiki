@@ -48,7 +48,7 @@ Using matplotlib backend: TkAgg
 
 ### **HOMS** Configuration
 
-The **HATS** Operation, Monitoring and Storage (HOMS) computer at the **OAFA* observatory is configured as follows:
+The **HATS** Operation, Monitoring and Storage (HOMS) computer at the **OAFA** observatory is configured as follows:
 
 ```
                         PYTHONPATH=/opt/HAX/python
