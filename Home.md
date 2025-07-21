@@ -77,6 +77,10 @@ The data model is described in `.xml` files located in the `HATSXMLPATH` directo
 ```
 where `YYYY-MM-DDTHH00` is the observation time in ISO format (see that minutes are set to 00, even if the observation starts after 0 minutes). Every hour a new pair of RBD/AUX files is created.
 
-RBD files have the Golay readouts in ADC units (integer number from 1 to $10^{24}-1$) 
+RBD are fixed-length binary files time-stamped 1-millisecond Golay and temperature sensors readouts in ADC units (integer numbers from $1$ to $10^{24}-1$), and the time-stamp in `husec` (100 µs) since 0 UT of the day among other data. AUX files are time-stamped, fixed-length binary 1-second files with right ascension, declination, azimuth and elevation read from the telescope mount; flags and special codes for the operation modes. 
 
-### Weath 
+### Weather Station
+
+The weather station data is stored in the AUX directory with the name `hats-YYYY-MM-DD.ws`. They are ascii files with time stamped records. `hatspy` has special routine to read these data files. 
+
+ 
