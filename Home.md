@@ -57,3 +57,14 @@ The **HATS** Operation, Monitoring and Storage (HOMS) computer at the **OAFA** o
                         HATS_WS_InputPath=/homs/HATS/data/aux
                         HATS_FFTProgram=/opt/HAX/python/HATS_fft
 ```
+
+## HATS Data Model
+
+**HATS** data is distributed between binary files and log (`ascii`). Astronomical data, or just *data*, is stored in `.rnd` binary files (for Raw Binary Data), auxiliary data is  stored in `.aux` binaly files. Auxiliary files are stored in a subdirectory of the main data directory. The log files are also stored in another subdirectory of the main data directory. This is
+```
+       data
+         :  
+         :__ aux 
+         : 
+         :__ log 
+```
