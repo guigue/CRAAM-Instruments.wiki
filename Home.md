@@ -1,5 +1,4 @@
-# HATSpy: User and Developer Manual 
-# V0.01
+# HATSpy: User and Developer Manual -- V0.01
 
 ## Introduction
 
@@ -60,7 +59,7 @@ The **HATS** Operation, Monitoring and Storage (HOMS) computer at the **OAFA** o
 
 ## HATS Data Model
 
-**HATS** data is distributed between binary files and log (`ascii`). Astronomical data, or just *data*, is stored in `.rbd` binary files (for Raw Binary Data), auxiliary data is stored in `.aux` binary files. Auxiliary files are stored in a subdirectory of the main data directory. The log files are stored in another subdirectory at the same main data directory level. Graphically:
+**HATS** data is distributed between binary and `ascii` files. Astronomical data, or just *data*, is stored in `.rbd` binary files (for Raw Binary Data), auxiliary data is stored in `.aux` binary files. Auxiliary files are stored in a subdirectory of the main data directory, also the weather station data is stored in the AUX subdirectory. The `log` files are stored in another subdirectory at the same data directory level. Graphically:
 ```
        root
          |
@@ -77,10 +76,10 @@ The data model is described in `.xml` files located in the `HATSXMLPATH` directo
 ```
 where `YYYY-MM-DDTHH00` is the observation time in ISO format (see that minutes are set to 00, even if the observation starts after 0 minutes). Every hour a new pair of RBD/AUX files is created.
 
-RBD are fixed-length binary files time-stamped 1-millisecond Golay and temperature sensors readouts in ADC units (integer numbers from $1$ to $10^{24}-1$), and the time-stamp in `husec` (100 µs) since 0 UT of the day among other data. AUX files are time-stamped, fixed-length binary 1-second files with right ascension, declination, azimuth and elevation read from the telescope mount; flags and special codes for the operation modes. 
+RBD are fixed-length binary files time-stamped 1-millisecond Golay and temperature sensors readouts in ADC units (integer numbers from $1$ to $10^{24}-1$), and the time-stamp in `husec` (100 µs) since 0 UT of the day among other data. AUX files are time-stamped, fixed-length binary 1-second files with right ascension, declination, azimuth, and elevation read from the telescope mount; flags and special codes for the operation modes. 
 
 ### Weather Station
 
-The weather station data is stored in the AUX directory with the name `hats-YYYY-MM-DD.ws`. They are ascii files with time stamped records. `hatspy` has special routine to read these data files. 
+The weather station data is stored in the AUX directory with the name `hats-YYYY-MM-DD.ws`. They are `ascii` files with time-stamped records. `hatspy` has a special routine to read these data files. 
 
  
