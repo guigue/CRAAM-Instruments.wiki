@@ -1,4 +1,16 @@
 # HATSpy: User and Developer Manual -- V0.01
+### Guigue (`a.k.a.` Guillermo Giménez de Castro)
+#### guigue@craam.mackenzie.br
+
+---
+
+![imagem](hats.png)
+
+*Copyright © 2025 by Guigue*
+*All rights reserved.*
+
+---
+
 
 ## Introduction
 
