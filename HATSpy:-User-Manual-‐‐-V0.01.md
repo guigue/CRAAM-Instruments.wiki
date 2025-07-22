@@ -216,9 +216,17 @@ where `N` is a positive integer value. There is no output return. The method add
 
 #### self.pwv()
 
-It takes no argument and computes the Precipitable Water Vapor content (PWV). The result is stored in the `PWV` dictionary field. 
+It takes no mandatory argument and computes the Precipitable Water Vapor content (PWV). The result is stored in the `PWV` dictionary field. 
 ```
 In [6]: ws.pwv()
 ```
+The PWV obtained is derived from simple formulas (Butler, B., ALMA memo 237, 1998). The H2O scale can be changed with the optional input parameter `h2o_scale=ff.ff` where `ff.ff` is the scale height in km. Default is 2.0 (km)
 
+#### self.plot()
+
+It takes an optional input parameter `var=str`, where `str` can be either `temperature`, `pressure`, `humidity` and (if it is already calculated) `PWV`, default is `temperature`
+```
+In [7]: ws.plot(var=`pressure`)
+```
+to plot the pressure in %. 
  
