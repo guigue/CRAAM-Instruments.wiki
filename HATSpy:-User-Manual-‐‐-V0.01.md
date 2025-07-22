@@ -104,7 +104,20 @@ will read the files hats-2025-04-08T1200.rbd and hats-2025-04-08T1200.aux and cr
 
 ### RBD Object
 
-The RBD object has three `ndarrays`: `rData` , `cData` and `Deconv`.  The first one is an image of the sent data from HICS to HOMS, i.e. uncalibrated data in ADC units, and the time in `husec`. The second array has the mVolts-converted data only, i.e. it has not `husec`. Finally, `Deconv` is an array with the time in `python` `datetime` format, the extracted amplitude of the Golay signal in mVolts, and the time in `husec` (this is needed since in the *deconvolution* process we change the time resolution) 
+The RBD object has three `ndarrays`: `rData` , `cData` and `Deconv`.  The first one is an image of the sent data from HICS to HOMS, i.e. uncalibrated data in ADC units, and the time in `husec`. The second array has the mVolts-converted data only, i.e. it has not `husec`. Finally, `Deconv` is an array with the time in `python` `datetime` format, the extracted amplitude of the Golay signal in mVolts, and the time in `husec` (this is needed since in the *deconvolution* process we change the time resolution). Below we show the description of each array.
+
+| **Name** | `dtype` | **Description** |
+|---|---|---|
+|`sample`|`<u4`| 32b unsigned integer with a sequential number.| 
+|`sec` | `<u4` | 32b unsigned integer with the seconds since 0 UT.| 
+|`ms` | `<u2` | 32 unsigned integer with the milliseconds since 0 UT.| 
+|`husec` | `<u8` | 64 unsigned integer with the time in 100 µm.| 
+|`golay` | `<i4` | 32b integer with the Golay output in ADC units.| 
+|`chopper` | `<i4` | 32b integer with the chopper voltage in ADC units.| 
+|`temp_hics` | `<i4` | 32b integer with the temperature of the embedded computer HICS in ADC units| 
+|`temp_env`|  `<i4` | 32b integer with the temperature of the external case of the Golay cell in ADC units|
+|`temp_golay` |  `<i4` | 32b integer with the temperature of the Golay cell in ADC units|
+
 
 ### AUX Object
 
@@ -124,7 +137,6 @@ The AUX object has one `ndarray` called `Data` with the following fields (`dtype
 | `object` | `<i4` | 32b integer with the object code | 
 | `opmode` | `<i4` |  32b integer with the operation mode code |
 |`time`| `O` | `datetime.datetime`object with the time|
-|---|---|---|
 
 
 
