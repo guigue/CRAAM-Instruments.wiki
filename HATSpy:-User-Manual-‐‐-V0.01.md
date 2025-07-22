@@ -104,7 +104,29 @@ will read the files hats-2025-04-08T1200.rbd and hats-2025-04-08T1200.aux and cr
 
 ### RBD Object
 
-The RBD object has three ndarrays: `rData` , `cData` and `Deconv`.  The first one is an image of the sent data from HICS to HOMS, i.e. uncalibrated data in ADC units, and the time in `husec`. The second array has the mVolts-converted data only, i.e. it has not `husec`. Finally, `Deconv` is an array with the time in `python` `datetime` format, the extracted amplitude of the Golay signal in mVolts, and the time in `husec` (this is needed since in the *deconvolution* process we change the time resolution) 
+The RBD object has three `ndarrays`: `rData` , `cData` and `Deconv`.  The first one is an image of the sent data from HICS to HOMS, i.e. uncalibrated data in ADC units, and the time in `husec`. The second array has the mVolts-converted data only, i.e. it has not `husec`. Finally, `Deconv` is an array with the time in `python` `datetime` format, the extracted amplitude of the Golay signal in mVolts, and the time in `husec` (this is needed since in the *deconvolution* process we change the time resolution) 
+
+### AUX Object
+
+The AUX object has one `ndarray` called `Data` with the following fields (`dtypes` more rigorously)
+
+| **Name** | `dtype` | **Description** |
+|---|---|---|
+|`husec`|`<u8`| 64b unsigned integer with the time in 100 µm |
+|`jd`| `<f8`| 64b floating with the julian day |
+|`sid`|`<f8`| 64b floating |
+| `elevation`| `<f8` | 64b floating with the current elevation in degrees| 
+|`azimuth` | `<f8` | 64b floating with the current azimuth in degrees| 
+|`right_ascension`| `<f8` | 64b floating with the current right ascension in degrees|  
+|`declination` | `<f8` | 64b floating with the current declination in degrees| 
+|`ra_rate` | `<f8` | 64b floating with the current right ascension rate (speed) in degrees s$^{-1}$| 
+| `dec_rate` | `<f8` | 64b floating with the current declination rate (speed) in degrees s$^{-1}$| 
+| `object` | `<i4` | 32b integer with the object code | 
+| `opmode` | `<i4` |  32b integer with the operation mode code |
+|`time`| `O` | `datetime.datetime`object with the time|
+|---|---|---|
+
+
 
 
  
