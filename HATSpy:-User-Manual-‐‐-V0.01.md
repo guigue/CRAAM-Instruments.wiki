@@ -106,7 +106,7 @@ will read the files hats-2025-04-08T1200.rbd and hats-2025-04-08T1200.aux and cr
 
 The RBD object has three `ndarrays`: `rData` , `cData` and `Deconv`.  The first one is an image of the sent data from HICS to HOMS, i.e. uncalibrated data in ADC units, and the time in `husec`. The second array has the mVolts-converted data only, i.e. it has not `husec`. Finally, `Deconv` is an array with the time in `python` `datetime` format, the extracted amplitude of the Golay signal in mVolts, and the time in `husec` (this is needed since in the *deconvolution* process we change the time resolution). Below we show the description of each array.
 
-**rData**
+####rData
 | **Name** | `dtype` | **Description** |
 |---|---|---|
 |`sample`|`<u4`| 32b unsigned integer with a sequential number.| 
@@ -119,6 +119,21 @@ The RBD object has three `ndarrays`: `rData` , `cData` and `Deconv`.  The first 
 |`temp_env`|  `<i4` | 32b integer with the temperature of the external case of the Golay cell in ADC units|
 |`temp_golay` |  `<i4` | 32b integer with the temperature of the Golay cell in ADC units|
 
+####cData
+| **Name** | `dtype` | **Description** |
+|---|---|---|
+|`golay` | `<f8` | 64b floating with the Golay output in mVolts. | 
+|`chopper` | `<f8` | 64b floating with the chopper mVolts. |
+|`temp_hics` | `<f8` | 64b floating with the embedded computer HICS temperature in °C |
+|`temp_env` | `<f8` | 64b floating with the environment temperature in °C |
+|`temp_golay`| `<f8`| 64b floating with the Golay temperature in °C |
+
+####Deconv
+| **Name** | `dtype` | **Description** |
+|---|---|---|
+| `time` |  `O` | a `datetime.datetime` object with the current time. | 
+| `husec` |`<u8` | a 64b unsigned integer with the mean time of the FFT in 100 µm|  
+| `amplitude` | `<f8` | a 64b floating with the amplitude of the Golay signal in mVolts. |
 
 ### AUX Object
 
