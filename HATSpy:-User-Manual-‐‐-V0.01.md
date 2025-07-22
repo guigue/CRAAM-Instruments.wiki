@@ -88,10 +88,23 @@ The data model is described in `.xml` files located in the `HATSXMLPATH` directo
 ```
 where `YYYY-MM-DDTHH00` is the observation time in ISO format (see that minutes are set to 00, even if the observation starts after 0 minutes). Every hour a new pair of RBD/AUX files is created.
 
-RBD are fixed-length binary files time-stamped 1-millisecond Golay and temperature sensors readouts in ADC units (integer numbers from $1$ to $10^{24}-1$), and the time-stamp in `husec` (100 µs) since 0 UT of the day among other data. AUX files are time-stamped, fixed-length binary 1-second files with right ascension, declination, azimuth, and elevation read from the telescope mount; flags and special codes for the operation modes. 
+RBD are fixed-length binary files time-stamped 1-millisecond Golay and temperature sensors readouts in ADC units (integer numbers from $0$ to $10^{24}-1$), and the time-stamp in `husec` (100 µs) since 0 UT of the day among other data. AUX files are time-stamped, fixed-length binary 1-second files with right ascension, declination, azimuth, and elevation read from the telescope mount; flags and special codes for the operation modes. 
 
 ### Weather Station
 
 The weather station data is stored in the AUX directory with the name `hats-YYYY-MM-DD.ws`. They are `ascii` files with time-stamped records. `hatspy` has a special routine to read these data files. 
+
+## Reading Data
+
+The command
+```
+In [1] h0 = HATS.hats(‘2025-04-08 1200’)
+```
+will read the files hats-2025-04-08T1200.rbd and hats-2025-04-08T1200.aux and create an object called `h0`. This object is formed by two objects `h0.rbd` and `h0.aux`. 
+
+### RBD Object
+
+The RBD object has three ndarrays: `rData` , `cData` and `Deconv`.  The first one is an image of the sent data from HICS to HOMS, i.e. uncalibrated data in ADC units, and the time in `husec`. The second array has the mVolts-converted data only, i.e. it has not `husec`. Finally, `Deconv` is an array with the time in `python` `datetime` format, the extracted amplitude of the Golay signal in mVolts, and the time in `husec` (this is needed since in the *deconvolution* process we change the time resolution) 
+
 
  
