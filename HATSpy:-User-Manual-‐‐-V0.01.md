@@ -98,9 +98,9 @@ The weather station data is stored in the AUX directory with the name `hats-YYYY
 
 The command
 ```
-In [1] h0 = HATS.hats(‘2025-04-08 1200’)
+In [1] h = HATS.hats(‘2025-04-08 1200’)
 ```
-will read the files `hats-2025-04-08T1200.rbd` and `hats-2025-04-08T1200.aux` and create an object called `h0`. This object is formed by two objects `h0.rbd` and `h0.aux`. 
+will read the files `hats-2025-04-08T1200.rbd` and `hats-2025-04-08T1200.aux` and create an object called `h0`. This object is formed by two objects `h.rbd` and `h.aux`. 
 
 ### RBD Object
 
