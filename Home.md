@@ -4,7 +4,6 @@
 
 ---
 
-![imagem](hats.png)
 
 *Copyright © 2025 by Guigue*
 *All rights reserved.*
