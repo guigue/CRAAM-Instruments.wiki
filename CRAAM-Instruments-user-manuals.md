@@ -1,1 +1,1 @@
-*   **[HATS](HATSpy:-User-Manual-‐‐-V0.01.md)**
+*   **[HATS](HATSpy:-User-Manual-‐‐-V0.01)**
