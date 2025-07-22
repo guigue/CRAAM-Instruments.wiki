@@ -14,7 +14,7 @@
 
 ## Introduction
 
-**HATSpy** is a set of programs written in `python` and `C` used to reduce and analyze data from the **HATS** telescope organized as an `ipython` profile. This manual was written and tested in the following OS: `Linux Debian` version 11 with `kernel  5.10.0-35-amd64`,  `python 3.9` and `ipython3 7.20`; and `Ubuntu 20.04.6`, `kernel 5.4.0-216-generic`, `python 3.8.10` and `ipython3 7.13`. 
+**HATSpy** is a set of programs written in `python` and `C` used to reduce and analyze data from the **HATS** telescope organized as an `ipython` profile. This manual was written and tested in the following OS: `Linux Debian 11` with `kernel  5.10.0-35-amd64`,  `python 3.9` and `ipython3 7.20`; and `Ubuntu 20.04.6`, `kernel 5.4.0-216-generic`, `python 3.8.10` and `ipython3 7.13`. 
 
 ## Installation
 
