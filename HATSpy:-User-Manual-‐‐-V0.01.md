@@ -5,12 +5,9 @@
 
 <p align="center">
 <img width="500" src="https://github.com/guigue/images/blob/main/github_manual.png">
-
-*Copyright © 2025 by Guigue*
-
-*All rights reserved.*
-
 </p>
+<h2 align="center">Copyright © 2025 by Guigue</h2>
+<h2 align="center">All rights reserved</h2>
 
 ---
 
