@@ -105,8 +105,8 @@ will read the files hats-2025-04-08T1200.rbd and hats-2025-04-08T1200.aux and cr
 ### RBD Object
 
 The RBD object has three `ndarrays`: `rData` , `cData` and `Deconv`.  The first one is an image of the sent data from HICS to HOMS, i.e. uncalibrated data in ADC units, and the time in `husec`. The second array has the mVolts-converted data only, i.e. it has not `husec`. Finally, `Deconv` is an array with the time in `python` `datetime` format, the extracted amplitude of the Golay signal in mVolts, and the time in `husec` (this is needed since in the *deconvolution* process we change the time resolution). Below we show the description of each array.
-| **rData**|
-|---|
+
+**rData**
 | **Name** | `dtype` | **Description** |
 |---|---|---|
 |`sample`|`<u4`| 32b unsigned integer with a sequential number.| 
