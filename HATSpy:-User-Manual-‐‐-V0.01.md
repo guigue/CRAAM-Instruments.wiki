@@ -27,7 +27,7 @@
 
 ### `hatspy` profile
 
-To create this profile you run the command `ipython profile create hats`. The go to the directory `$HOME/ipython/profile_hats/startup` and create the file `00-hats.py` with the following lines
+To create this profile you run the command `ipython3 profile create hats`. The go to the directory `$HOME/ipython/profile_hats/startup` and create the file `00-hats.py` with the following lines
 ```
               import HATS 
               from HATSTools import *
