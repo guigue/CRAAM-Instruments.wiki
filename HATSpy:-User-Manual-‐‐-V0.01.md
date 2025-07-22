@@ -2,8 +2,9 @@
 #### guigue@craam.mackenzie.br
 
 ---
+
 <p align="center">
-![HATS](https://github.com/guigue/images/blob/main/github_manual.png)
+<img source="https://github.com/guigue/images/blob/main/github_manual.png>
 </p>
 
 *Copyright © 2025 by Guigue*
