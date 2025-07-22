@@ -194,6 +194,7 @@ Two objects of the **HATS** class can be merged into a single one by just using 
 ```
 In [3]: h = h1 + h2
 ```
+with `h1`and `h2` two **HATS** objects.
 
 ### self.plot()
 
