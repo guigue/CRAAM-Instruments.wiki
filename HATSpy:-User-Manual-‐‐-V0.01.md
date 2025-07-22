@@ -188,5 +188,37 @@ hh=h.extract([Time('YYYY-MM-DDTHH:mm:ss').to_datetime(),Time('YYYY-MM-DDTHH:mm:s
 ```
 The return `hh` is an object of the **HATS** class.
  
+### Concatenating 2 files (or the addition overload)
+
+Two objects of the **HATS** class can be merged into a single one by just using the `+` symbol
+```
+In [3]: h = h1 + h2
+```
+
+### self.plot()
+
+It is a simple plotting method; it opens a Figure window and returns the time in an array of `datetime.datetime` objects
+```
+In [4]: t=h.plot()
+```
+The method plots `self.rbd.Deconv['amplitude']` in function of time.
+
+### self.smooth()
+
+It computes the running mean of the `Deconv['amplitude']` array. It takes one argument with the number of data bins that will be used to compute the smooth
+```
+In [5]: h.smooth(N)
+```
+where `N` is a positive integer value. There is no output return. The method adds a new column in the `Deconv` array
+`self.rbd.Deconv.smooth` : a 64b floating with the *smoothed* amplitudes. Since the original data (`amplitude`) is preserved, the method can be run any number of times as needed until satisfied.
+
+### Weather Station Methods
+
+#### self.pwv()
+
+It takes no argument and computes the Precipitable Water Vapor content (PWV). The result is stored in the `PWV` dictionary field. 
+```
+In [6]: ws.pwv()
+```
 
  
