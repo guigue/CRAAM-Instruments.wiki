@@ -4,11 +4,11 @@
 ---
 
 <p align="center">
-<img src="https://github.com/guigue/images/blob/main/github_manual.png">
-</p>
+<img width="200" src="https://github.com/guigue/images/blob/main/github_manual.png">
 
 *Copyright © 2025 by Guigue*
 *All rights reserved.*
+</p>
 
 ---
 
