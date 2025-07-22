@@ -1,1 +1,1 @@
-*   **[HATS](HATSpy:-User-Manual-‐‐-V0.01)**
+*   **[HATS](https://github.com/guigue/CRAAM-Instruments/wiki/HATSpy:-User-Manual-%E2%80%90%E2%80%90-V0.01)**
