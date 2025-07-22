@@ -4,7 +4,7 @@
 ---
 
 <p align="center">
-<img width="200" src="https://github.com/guigue/images/blob/main/github_manual.png">
+<img width="600" src="https://github.com/guigue/images/blob/main/github_manual.png">
 
 *Copyright © 2025 by Guigue*
 *All rights reserved.*
