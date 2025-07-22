@@ -2,7 +2,7 @@
 #### guigue@craam.mackenzie.br
 
 ---
-<p align-center>
+<p align="center">
 ![HATS](https://github.com/guigue/images/blob/main/github_manual.png)
 </p>
 
