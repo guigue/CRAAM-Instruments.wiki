@@ -1,6 +1,6 @@
 ### Guigue (`a.k.a.` Guillermo Giménez de Castro)
 #### guigue@craam.mackenzie.br
-![HATS](file://ogma/guigue/HATS/Fotos/C2025-04/github_manual.png)
+![HATS]()
 ---
 
 
