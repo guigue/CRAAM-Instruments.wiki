@@ -132,8 +132,9 @@ The RBD object has three `ndarrays`: `rData` , `cData` and `Deconv`.  The first 
 | **Name** | `dtype` | **Description** |
 |---|---|---|
 | `time` |  `O` | a `datetime.datetime` object with the current time. | 
-| `husec` |`<u8` | a 64b unsigned integer with the mean time of the FFT in 100 µm|  
+| `husec` |`<u8` | a 64b unsigned integer with the mean time of the FFT in 100 µm*|  
 | `amplitude` | `<f8` | a 64b floating with the amplitude of the Golay signal in mVolts. |
+* We take 128 sequential values to compute the FFT. `husec` corresponds to the center of this time 
 
 ### AUX Object
 
@@ -148,13 +149,25 @@ The AUX object has one `ndarray` called `Data` with the following fields (`dtype
 |`azimuth` | `<f8` | 64b floating with the current azimuth in degrees| 
 |`right_ascension`| `<f8` | 64b floating with the current right ascension in degrees|  
 |`declination` | `<f8` | 64b floating with the current declination in degrees| 
-|`ra_rate` | `<f8` | 64b floating with the current right ascension rate (speed) in degrees s$^{-1}$| 
-| `dec_rate` | `<f8` | 64b floating with the current declination rate (speed) in degrees s$^{-1}$| 
+|`ra_rate` | `<f8` | 64b floating with the current right ascension rate (speed) in degrees/s| 
+| `dec_rate` | `<f8` | 64b floating with the current declination rate (speed) in degrees/s| 
 | `object` | `<i4` | 32b integer with the object code | 
 | `opmode` | `<i4` |  32b integer with the operation mode code |
 |`time`| `O` | `datetime.datetime`object with the time|
 
+### Weather Station Data
 
-
+The command
+```
+ws = HATS.ws('YYYY-MM-DD')
+```
+reads the weather data and stores it in the object called `ws`. This object has a dictionary called `data` with the following keys
+|**Name**|**type**|**Description**|
+|---|---|---|
+|`time` | `O` | a `datetime.datetime` object with the time | 
+| `temperature` | `float64` | a 64b floating with the air temperature in °C |
+| `humidity` | `float64` | a 64b floating with the air humidity in % | 
+|`pressure` | `float64` | a 64b floating with the air pressure in HPa |
+There is a `pwv` key which is empty. This is an error that future **HATSpy** versions will correct
 
  
