@@ -171,4 +171,22 @@ reads the weather data and stores it in the object called `ws`. The argument of 
 
 There is a `pwv` key which is empty. This is an error that future **HATSpy** versions will correct
 
+## HATS Methods
+
+### self.getTimeAxis()
+
+Converts `husec` values into `datetime.datetime` objects. It takes two arguments: the `husec` field and `MetaData` and returns a  `ndarray` of `datetime` objects with size `h.rbd.rData['husec'].shape[0]`. 
+
+```
+In [2]: t=h.getTimeAxis(h.rbd.rData['husec'],h.MetaData)
+```
+### self.extract()
+
+Extracts a data interval from `self`. It takes an argument as a list of 2 elements of type `datetime.datetime`
+```
+hh=h.extract([Time('YYYY-MM-DDTHH:mm:ss').to_datetime(),Time('YYYY-MM-DDTHH:mm:ss').to_datetime()])
+```
+The return `hh` is an object of the **HATS** class.
+ 
+
  
