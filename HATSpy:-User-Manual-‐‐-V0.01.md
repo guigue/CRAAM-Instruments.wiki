@@ -6,8 +6,8 @@
 <p align="center">
 <img width="500" src="https://github.com/guigue/images/blob/main/github_manual.png">
 </p>
-<h3 align="center">Copyright © 2025 by Guigue</h3>
-<h3 align="center">All rights reserved</h3>
+<h4 align="center">Copyright © 2025 by Guigue</h4>
+<h4 align="center">All rights reserved</h4>
 
 ---
 
