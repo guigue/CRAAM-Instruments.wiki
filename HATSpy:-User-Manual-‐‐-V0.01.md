@@ -160,7 +160,8 @@ The command
 ```
 ws = HATS.ws('YYYY-MM-DD')
 ```
-reads the weather data and stores it in the object called `ws`. This object has a dictionary called `data` with the following keys
+reads the weather data and stores it in the object called `ws`. The argument of the command is the time in ISO format. Files have the data for one day long in 5-second time bins. The `ws` object has a dictionary called `data` with the following keys
+
 |**Name**|**type**|**Description**|
 |---|---|---|
 |`time` | `O` | a `datetime.datetime` object with the time | 
