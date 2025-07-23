@@ -225,7 +225,7 @@ The PWV obtained is derived from simple formulas (Butler, B., ALMA memo 237, 199
 
 #### self.plot()
 
-It takes an optional input parameter `var=str`, where `str` can be either `temperature`, `pressure`, `humidity` or (if it is already calculated) `PWV`; the default is `temperature`
+It takes an optional input parameter `var=str`, where `str` can be either `'temperature'`, `'pressure'`, `'humidity'`, or (if it is already calculated) `'PWV'`; the default is `'temperature'` when no parameter is given.
 ```
 In [7]: ws.plot(var=`pressure`)
 ```
