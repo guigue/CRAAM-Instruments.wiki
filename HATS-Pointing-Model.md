@@ -8,9 +8,9 @@ $\Delta x_i = \sum f_i(x_1,x_2) \times A_i$
 
 where $x_1,x_2$ are the telescope coordinates (they can be azimuth and elevation, or right ascension and declination), $f_i$ are the different functions, and $A_i$ are the parameters. Examples of functions $f_i(x_1,x_2)$ are
 
-$\Delta h = -MA \cos(h) \tan(\delta) \quad , \quad \Delta \delta = +MA \sin (h) 
+$\Delta h = -MA \cos(h) \tan(\delta) \quad , \quad \Delta \delta = +MA \sin (h)$
 
-\Delta \delta = + ID $
+$\Delta \delta = + ID$
    
 with $h$ the hour angle and $\delta$ the declination. The left formula is the correction for the hour angle; the right formula, is the correction for the declination. 
 
