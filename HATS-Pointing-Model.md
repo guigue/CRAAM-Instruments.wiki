@@ -45,6 +45,6 @@ Every pointing correction is stored in the file `/home/observer/Library/Applicat
 The new model has to be introduced in TheSky X software. Unfortunately, it hasn't a way to `import` the table. The values must be written manually. The procedure is as follow. In the main TheSky X window, open the **Tools** menu option, in the top menu bar.
 
 <p align="center">
-<img width="500" src="https://github.com/guigue/images/blob/main/github_manual.png">
+<img width="500" src="https://github.com/guigue/images/blob/main/tpoint_01.png">
 </p>
 
