@@ -58,7 +58,7 @@ A note on names. TheSky X changes some parameter names. Here is the translation 
 
 <div align="center">
 
-| **TPoint** Name | **TheSky X** name|
+| **TPoint name** | **TheSky X name**|
 |---|---|
 | HHSH | HHSH1-HHSH1 |
 | HHCH | HHCH1-HHCH1 |
