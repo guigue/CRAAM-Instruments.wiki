@@ -36,5 +36,13 @@ The following table shows the parameter names and their values as of 2025-04-13:
 
 ## Model Determination
 
-Every pointing correction is stored in the file `/home/observer/Library/Application Support/Software Bisque/TheSkyX Professional Edition/TPoint/TPoint base run in.dat in.dat` 
+Every pointing correction is stored in the file `/home/observer/Library/Application Support/Software Bisque/TheSkyX Professional Edition/TPoint/TPoint base run in.dat`. After a series of corrections is saved, we can use this file to obtain a new model using the  TPoint software. 
+
+(Need to be written)
+
+## Model Introduction
+
+The new model has to be introduced in TheSky X software. Unfortunately, it hasn't a way to `import` the table. The values must be written manually. The procedure is as follow. In the main TheSky X window, open the **Tools** menu option, in the top menu bar.
+
+  
 
