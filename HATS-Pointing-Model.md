@@ -6,7 +6,8 @@ The Pointing Model is a function that corrects the telescope pointing. The funct
 
 $\Delta x_i = \sum f_i(x_1,X_2) \times A_i$
 
-where $_1,x_2$ are the telescope coordinates (they can be azimuth and elevation, or right ascension and declination), $f_i$ are the different functions, and $A_i$ are the parameters. Examples of functions are
+where $x_1,x_2$ are the telescope coordinates (they can be azimuth and elevation, or right ascension and declination), $f_i$ are the different functions, and $A_i$ are the parameters. Examples of functions are
+
 $\Delta h = -MA \cos h \tan \delta \quad \Delta \delta = +MA \sin h $    
 
 HATS uses TPoint to obtain a pointing model from measurements done during observations. At present, HATS pointing model has 7 functions. The following table shows the parameter names and their values as of 2025-04-13: 
