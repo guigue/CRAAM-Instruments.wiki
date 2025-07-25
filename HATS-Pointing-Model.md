@@ -55,8 +55,9 @@ In the screen capture above, only the first three parameters can be seen. Use th
 </p>
  
 A note on names. TheSky X changes some parameter names. Here is the translation table:
+
+| **TPoint** Name | **TheSky X** name|
 |---|---|
-| TPoint Name | TheSky X name|
 | HHSH | HHSH1-HHSH1 |
 | HHCH | HHCH1-HHCH1 |
 | HDSH | HDSH1-HDSH1 |
