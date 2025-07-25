@@ -54,3 +54,11 @@ In the screen capture above, only the first three parameters can be seen. Use th
 <img width="200" src="https://github.com/guigue/images/blob/main/tpoint_03.png">
 </p>
  
+A note on names. TheSky X changes some parameter names. Here is the translation table:
+|---|---|
+| TPoint Name | TheSky X name|
+| HHSH | HHSH1-HHSH1 |
+| HHCH | HHCH1-HHCH1 |
+| HDSH | HDSH1-HDSH1 |
+| HDCH | HDCH1-HDCH1 |
+
