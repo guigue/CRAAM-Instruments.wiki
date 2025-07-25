@@ -36,5 +36,5 @@ The following table shows the parameter names and their values as of 2025-04-13:
 
 ## Model Determination
 
-Every pointing correction is stored in the file `/home/observer/Library/Application\ Support/Software\ Bisque/TheSkyX\ Professional\ Edition/TPoint/TPoint\ base\ run\ in.dat in.dat` 
+Every pointing correction is stored in the file `/home/observer/Library/Application Support/Software Bisque/TheSkyX Professional Edition/TPoint/TPoint base run in.dat in.dat` 
 
