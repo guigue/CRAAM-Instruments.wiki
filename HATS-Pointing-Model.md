@@ -57,10 +57,12 @@ In the screen capture above, only the first three parameters can be seen. Use th
 A note on names. TheSky X changes some parameter names. Here is the translation table:
 
 <p align="center">
+
 | **TPoint** Name | **TheSky X** name|
 |---|---|
 | HHSH | HHSH1-HHSH1 |
 | HHCH | HHCH1-HHCH1 |
 | HDSH | HDSH1-HDSH1 |
 | HDCH | HDCH1-HDCH1 |
+
 </p>
