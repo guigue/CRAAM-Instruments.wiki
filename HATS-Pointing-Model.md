@@ -48,3 +48,9 @@ The new model has to be introduced in TheSky X software. Unfortunately, it hasn'
 <img width="800" src="https://github.com/guigue/images/blob/main/tpoint_02.png">
 </p>
 
+In the screen capture above, only the first three parameters can be seen. Use the vertical right sliding bar to move down and find the last four parameters. Clicking over a parameter opens a new small window where one can change the value
+
+<p align="center">
+<img width="200" src="https://github.com/guigue/images/blob/main/tpoint_01.png">
+</p>
+ 
