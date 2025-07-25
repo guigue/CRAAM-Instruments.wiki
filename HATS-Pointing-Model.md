@@ -18,7 +18,7 @@ HATS currently uses 7 functions in the Pointing Model which was developed by Pat
 1. The set of functions to use. HATS model uses 7 functions described in the TPoint manual.
 1. The value of each parameter.    
 
-HATS uses TPoint to obtain the parameters values from measurements done during observations. The following table shows the parameter names and their values as of 2025-04-13 (the functions can be consulted in the TPoint manual): 
+The following table shows the parameter names and their values as of 2025-04-13: 
 ```
   Name     Value
   ID       -815
@@ -30,8 +30,11 @@ HATS uses TPoint to obtain the parameters values from measurements done during o
   HDCH    +8714
 ```
 
-## Measurements
+## Pointing Corrections and Measurements
 
 (Needs to be written)
 
-## Model determination
+## Model Determination
+
+Every pointing correction is stored in the file `/home/observer/Library/Application\ Support/Software\ Bisque/TheSkyX\ Professional\ Edition/TPoint/TPoint\ base\ run\ in.dat in.dat` 
+
