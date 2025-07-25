@@ -3,7 +3,9 @@
 ## Introduction
 
 The Pointing Model is a function that corrects the telescope pointing. The function is composed of several terms each one has two factors: a function of the telescope coordinates that can be a trigonometric or polynomial; and a parameter that multiplies the function.  The final correction value is obtained by adding all the different terms. 
+
 $\Delta x_i = \sum f_i(x_1,X_2) \times A_i$
+
 where $_1,x_2$ are the telescope coordinates (they can be azimuth and elevation, or right ascension and declination), $f_i$ are the different functions, and $A_i$ are the parameters. Examples of functions are
 $\Delta h = -MA \cos h \tan \delta \quad \Delta \delta = +MA \sin h $    
 
