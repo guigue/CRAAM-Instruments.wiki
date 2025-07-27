@@ -196,8 +196,17 @@ hh=h.extract([Time('YYYY-MM-DD HH:mm:ss').datetime,Time('YYYY-MM-DD HH:mm:ss').d
 ```
 This command will create a new object `hh` and save its contents to the file `My_Name.pkl` . Later this file can be read with 
 ```
-mh = HATS.hats(pklnmae='My_Name.pkl')
+mh = HATS.hats(pklname='My_Name.pkl')
 ```
+Follows a real example:
+```
+In [1]: h=HATS.hats('2025-07-20 1400')
+In [2]: hh=h.extract([Time('2025-07-20 14:00').datetime,Time('2025-07-20 14:04').datetime],save=True,pklname='h_2025_07_20-14_00-14_04.pkl')
+In [3]: scans = HATS.hats(pklname='h_2025_07_20-14_00-14_04.pkl')
+```
+The new created object `scans` has HATS data for the interval '2025-07-20 14:00' to '2025-07-20 14:04'.
+
+
 
  
 ### Concatenating 2 files (or the addition overload)
