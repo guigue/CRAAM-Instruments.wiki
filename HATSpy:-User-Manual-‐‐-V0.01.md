@@ -184,9 +184,21 @@ In [2]: t=h.getTimeAxis(h.rbd.rData['husec'],h.MetaData)
 
 Extracts a data interval from `self`. It takes an argument as a list of 2 elements of type `datetime.datetime`
 ```
-hh=h.extract([Time('YYYY-MM-DDTHH:mm:ss').to_datetime(),Time('YYYY-MM-DDTHH:mm:ss').to_datetime()])
+hh=h.extract([Time('YYYY-MM-DD HH:mm:ss').datetime,Time('YYYY-MM-DD HH:mm:ss').datetime])
 ```
 The return `hh` is an object of the **HATS** class.
+
+#### Extract, save and recover
+
+It is very practical for future uses to save the extracted object in a binary file. python has the `pickle` binary format that can be used. Then the previous instruction can be changed to
+```
+hh=h.extract([Time('YYYY-MM-DD HH:mm:ss').datetime,Time('YYYY-MM-DD HH:mm:ss').datetime], save=True, pklname='My_Name.pkl')
+```
+This command will create a new object `hh` and save its contents to the file `My_Name.pkl` . Later this file can be read with 
+```
+mh = HATS.hats(pklnmae='My_Name.pkl')
+```
+
  
 ### Concatenating 2 files (or the addition overload)
 
